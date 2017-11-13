@@ -23,7 +23,7 @@ http://localhost:8080/sarojtutorial/student?firstName=sk1
 ```
 3. Get Student By Id. HTTP Method: GET
 ```
-http://localhost:8080/sarojtutorial/student/001
+http://localhost:8080/sarojtutorial/student/0001
 ```
 4. Delete Student. HTTP Method: DELETE
 ```
