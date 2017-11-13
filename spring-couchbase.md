@@ -1,5 +1,5 @@
-## Exposed Apis
-###. Add Student. HTTP Method: POST
+## Exposed APIs
+1. Add Student. HTTP Method: POST
 ```
 http://localhost:8080/sarojtutorial/student
 ```
@@ -17,15 +17,15 @@ http://localhost:8080/sarojtutorial/student
 }
 ```
 
-###2. Get Student By first name. HTTP Method: GET
+2. Get Student By first name. HTTP Method: GET
 ```
 http://localhost:8080/studenttutorial/student?fName=saroj
 ```
-###3. Get Student By Id. HTTP Method: GET
+3. Get Student By Id. HTTP Method: GET
 ```
 http://localhost:8080/studenttutorial/student/001
 ```
-###4. Delete Student. HTTP Method: DELETE
+4. Delete Student. HTTP Method: DELETE
 ```
 http://localhost:8080/studenttutorial/student
 ```
