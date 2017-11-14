@@ -1,3 +1,4 @@
+This wiki contains the list of Apis which we have developed as part of this project.
 ## Exposed APIs
 1. Add Student. HTTP Method: POST
 ```
